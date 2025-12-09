@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>The Kid and the Wolf</title>
+<link href="https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+    * {margin: 0; padding: 0;}
+    body {
+        background: beige;
+    } 
+    h1 {
+        font-family: "UnifrakturMaguntia", cursive;
+        font-weight: 100;
+        font-size: 7.5rem;
+        text-align: center;
+        margin: 48px auto 24px auto;
+        color: black;
+    } 
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    } 
+    p {
+        font: 16pt/1.5em 'Love Ya Like a Sister', cursive;
+        color: black;
+        width: 70ch;
+        margin: 48px auto;
+    }
+    .font-buttons {
+        text-align: center;
+        margin: 15px auto 24px auto; 
+    }
+    .font-buttons button {
+        font-size: 1em;
+        padding: 8px 16px;
+        margin: 0 5px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        background-color: #964B00;
+        color: #FFF8F0;
+    }
+    .font-buttons button:hover {
+        background-color: #A67B5B;
+    }
+</style>
+</head>
+
+<body>
+    <h1>The Kid and the Wolf</h1>
+
+    <img src="the kid and the wolf.jpg" alt="The Kid and the Wolf" />
+
+    <div class="font-buttons">
+        <button id="increase-font">Increase Font</button>
+        <button id="decrease-font">Increase Font</button>
+    </div>
+
+    <p id="story-text">
+        A KID, returning without protection from the pasture, was pursued
+        by a Wolf. Seeing he could not escape, he turned round, and
+        said: "I know, friend Wolf, that I must be your prey, but before
+        I die I would ask of you one favor you will play me a tune to
+        which I may dance." The Wolf complied, and while he was piping
+        and the Kid was dancing, some hounds hearing the sound ran up and
+        began chasing the Wolf. Turning to the Kid, he said, "It is just
+        what I deserve; for I, who am only a butcher, should not have
+        turned piper to please you." In time of dire need, clever thinking is key or Outwit your enemy to save your skin. 
+    </p>
+
+    <script language="javascript" type="text/javascript">
+        const storyText = document.getElementById('story-text');
+        
+        let currentFontSize = 16;
+        const sizeStep = 2;
+
+        document.getElementById('increase-font').onclick = function() {
+            if (currentFontSize < 28) { 
+                currentFontSize += sizeStep;
+                storyText.style.fontSize = currentFontSize + 'pt';
+            }
+        };
+
+        document.getElementById('decrease-font').onclick = function() {
+            if (currentFontSize > 12) {
+                currentFontSize -= sizeStep;
+                storyText.style.fontSize = currentFontSize + 'pt';
+            }
+        };
+    </script>
+</body>
+</html>
